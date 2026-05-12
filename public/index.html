@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vegan Diet 103 — Your Weekly Vegan Newsletter</title>
+  <meta name="description" content="Every Thursday, get fresh vegan recipes, real motivation, and the best new plant-based finds — straight to your inbox. Free forever.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Lucide icon system — loads before script.js -->
+  <script src="https://unpkg.com/lucide@0.344.0/dist/umd/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-icon" aria-hidden="true"><i data-lucide="leaf"></i></span>
+        <span>Vegan Diet 103</span>
+      </a>
+      <div class="nav-right">
+        <a href="#features" class="nav-link">What's inside</a>
+        <a href="#subscribe" class="nav-cta">Subscribe Free</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="hero-canvas" aria-hidden="true">
+      <div class="hc hc-1"></div>
+      <div class="hc hc-2"></div>
+      <div class="hc hc-3"></div>
+    </div>
+
+    <div class="container hero-container">
+      <p class="hero-badge">
+        <i data-lucide="leaf" aria-hidden="true"></i>
+        Every Thursday · Free Forever
+      </p>
+
+      <h1 class="hero-h1">Eat Plants.<br><em>Feel Alive.</em></h1>
+
+      <p class="hero-sub">
+        Your weekly guide to plant-based living — tried recipes, real motivation,
+        and the best new vegan finds. No fluff. No judgment.
+      </p>
+
+      <!-- Pill-form: email input + button fused into one white capsule -->
+      <form class="subscribe-form hero-form" id="heroForm" novalidate>
+        <div class="pill-wrap">
+          <input
+            type="email"
+            name="email"
+            class="pill-input"
+            placeholder="your@email.com"
+            autocomplete="email"
+            aria-label="Email address"
+            required
+          >
+          <button type="submit" class="pill-btn">
+            <span class="btn-text">
+              Join the Table <i data-lucide="arrow-right" aria-hidden="true"></i>
+            </span>
+            <span class="btn-loading" hidden aria-hidden="true">Joining…</span>
+          </button>
+        </div>
+        <p class="form-note hero-note">Join 12,000+ plant-based readers · Unsubscribe anytime</p>
+        <div class="form-message" role="alert" aria-live="polite"></div>
+      </form>
+    </div>
+
+    <!-- Decorative floating plants -->
+    <div class="hero-flora" aria-hidden="true">
+      <span class="flora f1">🌿</span>
+      <span class="flora f2">🍃</span>
+      <span class="flora f3">🌱</span>
+      <span class="flora f4">🌿</span>
+      <span class="flora f5">🍃</span>
+      <span class="flora f6">🌿</span>
+    </div>
+
+    <!-- Scroll nudge -->
+    <a href="#features" class="scroll-hint" aria-label="Scroll to learn more">
+      <i data-lucide="chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features section" id="features" aria-labelledby="features-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label"><i data-lucide="leaf" aria-hidden="true"></i> What You'll Get</p>
+        <h2 id="features-heading">Everything you need<br>to thrive on plants</h2>
+        <p class="section-sub">One email, every Thursday. That's all it takes to keep your vegan journey on track.</p>
+      </div>
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap" aria-hidden="true">
+            <i data-lucide="utensils"></i>
+          </div>
+          <h3>Weekly Recipes</h3>
+          <p>From quick 20-minute dinners to weekend meal preps — every recipe is tested, plant-based, and genuinely delicious. No complicated ingredients, no excuses.</p>
+          <span class="feature-tag">🥗 50+ tested recipes</span>
+        </div>
+
+        <div class="feature-card feature-card--accent">
+          <div class="feature-icon-wrap" aria-hidden="true">
+            <i data-lucide="heart"></i>
+          </div>
+          <h3>Motivation & Mindset</h3>
+          <p>Honest stories, practical lifestyle tips, and gentle encouragement for every stage of your vegan journey. You don't have to figure it out alone.</p>
+          <span class="feature-tag">💚 Weekly inspiration</span>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrap" aria-hidden="true">
+            <i data-lucide="shopping-bag"></i>
+          </div>
+          <h3>New Product Picks</h3>
+          <p>We try the newest vegan products so you don't have to guess at the grocery store. From pantry staples to exciting new finds — curated weekly.</p>
+          <span class="feature-tag">🛍️ Curated weekly</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials section" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label"><i data-lucide="star" aria-hidden="true"></i> Reader Love</p>
+        <h2 id="testimonials-heading">Real people,<br>real results</h2>
+      </div>
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card">
+          <div class="t-quote" aria-hidden="true">"</div>
+          <div class="stars" aria-label="5 out of 5 stars">
+            <i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i>
+          </div>
+          <blockquote>
+            I went vegan 6 months ago and Vegan Diet 103 made the transition so much easier. I actually look forward to Thursdays now!
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="avatar" aria-hidden="true">MR</div>
+            <div class="author-info">
+              <strong>Maya R.</strong>
+              <span>Home Cook &amp; New Vegan</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card testimonial-card--featured">
+          <div class="t-quote" aria-hidden="true">"</div>
+          <div class="stars" aria-label="5 out of 5 stars">
+            <i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i>
+          </div>
+          <blockquote>
+            The recipes are practical, not fancy. As a busy parent, that's exactly what I needed. My kids actually eat these meals!
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="avatar" aria-hidden="true">JT</div>
+            <div class="author-info">
+              <strong>James T.</strong>
+              <span>Parent &amp; Weekend Athlete</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="t-quote" aria-hidden="true">"</div>
+          <div class="stars" aria-label="5 out of 5 stars">
+            <i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i><i data-lucide="star" aria-hidden="true"></i>
+          </div>
+          <blockquote>
+            Finally a newsletter that doesn't make veganism feel like a punishment. The product picks section alone is worth subscribing for.
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="avatar" aria-hidden="true">PK</div>
+            <div class="author-info">
+              <strong>Priya K.</strong>
+              <span>Nutritionist &amp; Food Blogger</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER PREVIEW -->
+  <section class="preview section" id="preview" aria-labelledby="preview-heading">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label"><i data-lucide="mail" aria-hidden="true"></i> Sample Issue</p>
+        <h2 id="preview-heading">Here's what lands<br>in your inbox</h2>
+        <p class="section-sub">A real look at a Thursday issue — no smoke and mirrors.</p>
+      </div>
+      <div class="email-preview" role="img" aria-label="Sample newsletter email">
+        <!-- macOS mail-style chrome -->
+        <div class="email-chrome" aria-hidden="true">
+          <span class="chrome-dot"></span>
+          <span class="chrome-dot"></span>
+          <span class="chrome-dot"></span>
+        </div>
+        <div class="email-header">
+          <div class="email-meta">
+            <span class="email-from">🌿 Vegan Diet 103 &lt;hello@vegandiet103.com&gt;</span>
+            <span class="email-date">Thu, May 8</span>
+          </div>
+          <div class="email-subject">This Week: 15-Min Miso Ramen + The Best Vegan Cheese We've Tried 🧀</div>
+        </div>
+        <div class="email-body">
+          <p class="email-greeting">Hey there, plant-powered friend 👋</p>
+          <p>This week, we're keeping things cozy and full of flavor. Whether you've been vegan for years or just getting started, there's something in this issue for you.</p>
+
+          <div class="email-section">
+            <div class="email-section-tag">🥗 THIS WEEK'S RECIPE</div>
+            <div class="email-recipe-card">
+              <span class="email-recipe-emoji">🍜</span>
+              <div>
+                <strong>15-Minute Miso Ramen</strong>
+                <p>Creamy, umami-rich, and weeknight-friendly. You'll make this on repeat.</p>
+                <div class="email-tags">
+                  <span class="email-tag">⏱ 15 min</span>
+                  <span class="email-tag">🌱 Vegan</span>
+                  <span class="email-tag">👩‍🍳 Easy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="email-section">
+            <div class="email-section-tag">💚 MOTIVATION OF THE WEEK</div>
+            <p class="email-quote">"Going vegan isn't about being perfect. It's about making progress. And you're already here — that counts."</p>
+          </div>
+
+          <div class="email-section">
+            <div class="email-section-tag">🛍️ PRODUCT PICK</div>
+            <p>We tried <strong>Violife's new smoked cheddar</strong> so you don't have to debate in the grocery aisle. Verdict: it actually melts. Rating: <strong>9/10 🔥</strong></p>
+          </div>
+
+          <p class="email-sign-off">Until next Thursday,<br><strong>The Vegan Diet 103 Team 🌿</strong></p>
+        </div>
+      </div>
+      <p class="preview-note">Your first issue arrives this Thursday. <a href="#subscribe">Sign up now <i data-lucide="arrow-right" aria-hidden="true"></i></a></p>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta section" id="subscribe" aria-labelledby="cta-heading">
+    <div class="container">
+      <div class="final-cta-inner">
+        <div class="cta-icon-wrap" aria-hidden="true">
+          <i data-lucide="mail"></i>
+        </div>
+        <p class="section-label light"><i data-lucide="leaf" aria-hidden="true"></i> Start Today</p>
+        <h2 id="cta-heading">Ready to start your<br>Thursday ritual?</h2>
+        <p class="final-cta-sub">
+          Join 12,000+ readers who get their weekly vegan fix.
+          Your first issue is this Thursday.
+        </p>
+        <form class="subscribe-form" id="ctaForm" novalidate>
+          <div class="form-row">
+            <input
+              type="email"
+              name="email"
+              class="form-input"
+              placeholder="your@email.com"
+              autocomplete="email"
+              aria-label="Email address"
+              required
+            >
+            <button type="submit" class="btn btn-cream">
+              <span class="btn-text">
+                Get My Free Issue <i data-lucide="arrow-right" aria-hidden="true"></i>
+              </span>
+              <span class="btn-loading" hidden aria-hidden="true">Joining…</span>
+            </button>
+          </div>
+          <p class="form-note light">Free forever · No spam · Unsubscribe with one click</p>
+          <div class="form-message" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="footer-logo">
+            <i data-lucide="leaf" aria-hidden="true"></i>
+            Vegan Diet 103
+          </span>
+          <p class="footer-tagline">Eat plants. Feel alive. Every Thursday.</p>
+        </div>
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram">
+            <i data-lucide="instagram"></i>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter / X">
+            <i data-lucide="twitter"></i>
+          </a>
+        </div>
+      </div>
+      <p class="footer-legal">Unsubscribe anytime. No spam. Ever.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
